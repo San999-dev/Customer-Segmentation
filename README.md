@@ -59,16 +59,21 @@ jupyter notebook customer_segmentation.ipynb
 
 📈 Example Visualization
 
-The following is an example of customer clusters plotted using K-Means:
+The following is an example of customer clusters plotted:
+
 <img width="695" height="470" alt="output_5_0" src="https://github.com/user-attachments/assets/9ae04d9f-6de7-4925-9a70-b452a44fc8c6" />
 
 <img width="562" height="455" alt="output_3_0" src="https://github.com/user-attachments/assets/f4be16b6-d5b2-4fa6-88e0-541ee614af70" />
 
+
 📄 License
+
 
 This project is licensed under the MIT License.
 
+
 🙌 Acknowledgements
+
 
 Kaggle Mall Customers dataset
 
